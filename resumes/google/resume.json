@@ -1,104 +1,195 @@
 {
   "basics": {
     "name": "Muhammad Harith Bin Rosly",
-    "label": "Programmer",
-    "email": "richard.hendriks@piedpiper.com",
-    "phone": "(+60) 123xxxx",
-    "website": "http://piedpiper.com",
-    "summary": "Richard hails from <strong>Tulsa</strong>. He has earned degrees from the University of Oklahoma and Stanford. (Go Sooners and Cardinals!) Before starting Pied Piper, he worked for <a href='http://www.hooli.xyz/'>Hooli</a> as a part time software developer. While his work focuses on applied information theory, mostly optimizing lossless compression schema of both the length-limited and adaptive variants, his non-work interests range widely, everything from quantum computing to chaos theory. He could tell you about it, but THAT would NOT be a <em>“length-limited”</em> conversation!",
+    "label": "Computer Engineering Graduate | QA Engineer",
+    "email": "harithrosly123@gmail.com",
+    "summary": "Detail-oriented Computer Engineering graduate (CGPA: 3.44) with hands-on experience in software quality assurance, cybersecurity, IT infrastructure, and data analytics. CompTIA SecurityX certified, with practical expertise in Python, automated workflows, and enterprise IT support. Worked as a QA Engineer at Teleport through the K-Youth Graduan programme, applying rigorous testing to improve product reliability and performance. Recipient of multiple innovation awards, including an INOTEK Gold Medal. Seeking a full-time opportunity.",
     "location": {
-      "address": "Newell Road",
-      "postalCode": "94303",
-      "city": "Palo Alto",
-      "countryCode": "US",
-      "region": "CA"
-    }
-  },
-  "skills": [
-    {
-      "name": "Web Development",
-      "level": "Master",
-      "keywords": [
-        "HTML",
-        "CSS",
-        "Javascript"
-      ]
+      "city": "Kajang",
+      "region": "Selangor",
+      "countryCode": "MY"
     },
-    {
-      "name": "Compression",
-      "level": "Master",
-      "keywords": [
-        "Mpeg",
-        "MP4",
-        "GIF"
-      ]
-    }
-  ],
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "harith-rosly",
+        "url": "https://www.linkedin.com/in/harith-rosly"
+      }
+    ]
+  },
   "work": [
     {
-      "company": "Pied Piper",
-      "position": "CEO/President",
-      "startDate": "2014-04-13",
-      "summary": "Pied Piper is a multi-platform technology based on a proprietary universal compression algorithm that has consistently fielded high Weisman Scores™ that are not merely competitive, but approach the theoretical limit of lossless compression.",
+      "company": "Teleport",
+      "position": "QA Engineer (K-Youth Development Programme)",
+      "startDate": "2026-08",
+      "endDate": "2026-11",
       "highlights": [
-        "Build an algorithm for artist to detect if their music was violating copy right infringement laws",
-        "Successfully won <a href='https://techcrunch.com/event-type/disrupt/'>Techcrunch Disrupt</a>",
-        "Optimized an algorithm that holds the current world record for Weisman Scores"
+        "<strong>Test engineering:</strong> Designed and executed over 100 structured test cases (positive, negative, edge case, and happy path) covering user interfaces and backend systems for microservices, order management, and bulk uploads.",
+        "<strong>API, webhook and integration testing:</strong> Validated Shopify Rates APIs across multi-item and multi-parcel payloads, tested Adyen webhook notification lifecycles (including HMAC security and JSON malformation), and verified Google Sign-In access controls and Swagger API documentation constraints.",
+        "<strong>Financial and data integrity:</strong> Spearheaded testing for currency rounding and conversion fixes (IDR, VND, MYR, SGD), database column mapping for bulk orders, and automated SHC (Special Handling Code) override and lock rules.",
+        "<strong>Production deployments:</strong> Worked with engineering and product teams to feed testing metrics into production change requests, using Jira, Confluence, Postman, and Sentry for error tracking and issue resolution."
       ]
     },
     {
-      "company": "Hooli",
-      "position": "Senior Software Engineer",
-      "startDate": "2014-01-01",
-      "endDate": "2014-04-06",
+      "company": "Thoth AI KL",
+      "position": "Data Analyst",
+      "startDate": "2025-12",
+      "endDate": "2026-03",
       "highlights": [
-        "Worked on optimizing the backend algorithms for <a href='http://www.hooli.xyz/'>Hooli</a>"
+        "Produced precise emotional and linguistic labels for large datasets used to improve machine learning models and speech recognition pipelines.",
+        "Audited cross-functional team submissions and verified complex revisions against quality benchmarks and client technical specifications.",
+        "Worked directly with quality assurance specialists and external partners to resolve labeling discrepancies and sustain a high output of production-grade training data.",
+        "Improved dataset reliability with systematic error-detection procedures and standardized workflows that reduced variance during high-volume processing."
       ]
     },
     {
-      "company": "Hooli",
-      "position": "Software Engineer",
-      "startDate": "2013-01-01",
-      "endDate": "2014-01-01",
+      "company": "Mediksoft Saintifik Sdn Bhd",
+      "position": "IT Engineer (Internship)",
+      "startDate": "2024-07",
+      "endDate": "2024-10",
       "highlights": [
-        "Contributed bugfixes and smaller features for <a href='http://www.hooli.xyz/'>Hooli</a>"
+        "Resolved hardware and software malfunctions across internal networks to improve uptime and remove technical bottlenecks.",
+        "Set up internal workstations, including software deployment and secure network configuration.",
+        "Wrote technical manuals and troubleshooting guides that streamlined helpdesk workflows for recurring hardware and software issues."
       ]
     }
   ],
-  "volunteer": [
+  "projects": [
     {
-      "organization": "CoderDojo",
-      "position": "Teacher",
-      "startDate": "2012-01-01",
-      "endDate": "2013-01-01",
-      "summary": "Global movement of free coding clubs for young people.",
+      "name": "Final Year Project: EnerRural - Adaptive Machine Learning Energy Hub for Rural Empowerment",
+      "startDate": "2024-07",
+      "endDate": "2025-07",
       "highlights": [
-        "Awarded 'Teacher of the Month'"
+        "Developed a Q-Learning reinforcement model in Python to optimize rural microgrid energy storage by analyzing solar patterns and real-time weather forecast data."
+      ],
+      "keywords": [
+        "Python",
+        "Q-Learning",
+        "Reinforcement Learning"
+      ]
+    },
+    {
+      "name": "Integrated Design Project: IQRA - Intelligent Quranic Recitation via AI",
+      "startDate": "2024-03",
+      "endDate": "2024-06",
+      "highlights": [
+        "Designed a real-time AI application using speech recognition and NLP to convert live Quranic recitations into synchronized on-screen text, improving accessibility and learning."
+      ],
+      "keywords": [
+        "Speech Recognition",
+        "NLP"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Quality Assurance",
+      "keywords": [
+        "Test Case Design",
+        "API Testing",
+        "Webhook Testing",
+        "Integration Testing",
+        "Data Validation",
+        "Postman",
+        "Swagger",
+        "Jira",
+        "Confluence",
+        "Sentry"
+      ]
+    },
+    {
+      "name": "Data & AI",
+      "keywords": [
+        "Python",
+        "SQL",
+        "Data Analysis",
+        "Data Annotation",
+        "Data Labeling",
+        "Reinforcement Learning",
+        "NLP",
+        "Speech Recognition",
+        "Speech-to-Text"
+      ]
+    },
+    {
+      "name": "IT & Security",
+      "keywords": [
+        "IT Support",
+        "Troubleshooting",
+        "Cybersecurity Awareness",
+        "Microsoft Office (Word, Excel, PowerPoint)"
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "keywords": [
+        "Leadership",
+        "Time Management",
+        "Problem-Solving",
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ]
+    },
+    {
+      "name": "Languages",
+      "keywords": [
+        "Malay (Native)",
+        "English (Proficient)"
       ]
     }
   ],
   "education": [
     {
-      "institution": "Stanford",
-      "area": "Computer Science",
-      "studyType": "B.S",
-      "location": "Palo Alto, CA",
-      "specialization": "Machine Learning",
-      "startDate": "2011-06-01",
-      "endDate": "2014-01-01",
-      "gpa": "GPA 4.0",
+      "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor of Computer Engineering with Honours",
+      "startDate": "2022-03",
+      "endDate": "2025-07",
+      "score": "CGPA: 3.44, Dean's List: 3 semesters",
       "courses": [
-        "<strong>DB1101</strong> - Basic SQL",
-        "<strong>CS2011</strong> - Java Introduction"
+        "Relevant coursework: Data Structure and Algorithm, Database & Cloud System, Information Security, Operating System, Machine Learning, Digital Image Processing, Artificial Intelligence"
       ]
+    },
+    {
+      "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
+      "area": "Electronics Engineering",
+      "studyType": "Diploma of Electronics Engineering",
+      "startDate": "2019-10",
+      "endDate": "2022-02",
+      "score": "CGPA: 3.50"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "CompTIA SecurityX",
+      "issuer": "CompTIA",
+      "date": "2026-07"
+    },
+    {
+      "name": "K-Youth Graduan (graduate training programme)",
+      "issuer": "Khazanah Youth Development Programme",
+      "date": "2026-11"
     }
   ],
   "awards": [
     {
-      "title": "Digital Compression Pioneer Award",
-      "date": "2014-11-01",
-      "awarder": "Techcrunch",
-      "summary": "There is no spoon."
+      "title": "Gold Medal",
+      "date": "2025",
+      "summary": "INOTEK 2425/2, Final Year Project (2025)"
+    },
+    {
+      "title": "Silver Medals",
+      "summary": "Jejak Inovasi (2025); Virtual Innovation Competition (VIC) (2024)"
+    },
+    {
+      "title": "Entrepreneurship Award",
+      "date": "2024",
+      "summary": "INOTEK 2324/2 (2024)"
+    },
+    {
+      "title": "Publications",
+      "summary": "Scopus Proceeding, DiFCON, MMU (2025); Proceeding Paper, Virtual Innovation Competition (VIC) (2024)"
     }
   ]
 }

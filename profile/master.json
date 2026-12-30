@@ -1,9 +1,9 @@
 {
   "basics": {
-    "name": "Muhammad Harith bin Rosly",
+    "name": "Muhammad Harith Bin Rosly",
+    "label": "Computer Engineering Graduate | QA Engineer",
     "email": "harithrosly123@gmail.com",
-    "phone": "+6019-2279027",
-    "summary": "Detail-oriented Computer Engineering graduate (CGPA: 3.44) with hands-on experience in software quality assurance, cybersecurity, IT infrastructure, and data analytics. CompTIA SecurityX certified with practical expertise in Python, automated workflows, and enterprise IT support. Proven track record as a Software QA Engineer at Teleport via the K-Youth Graduan program, specializing in rigorous testing methodologies to drive product reliability and performance. Recipient of multiple innovation awards, including an INOTEK Gold Medal, seeking a full-time professional opportunity starting December 2026.",
+    "summary": "Detail-oriented Computer Engineering graduate (CGPA: 3.44) with hands-on experience in software quality assurance, cybersecurity, IT infrastructure, and data analytics. CompTIA SecurityX certified, with practical expertise in Python, automated workflows, and enterprise IT support. Worked as a QA Engineer at Teleport through the K-Youth Graduan programme, applying rigorous testing to improve product reliability and performance. Recipient of multiple innovation awards, including an INOTEK Gold Medal. Seeking a full-time opportunity.",
     "location": {
       "city": "Kajang",
       "region": "Selangor",
@@ -24,10 +24,10 @@
       "startDate": "2026-08",
       "endDate": "2026-11",
       "highlights": [
-        "<strong>End-to-End Quality Assurance & Test Engineering:</strong> Designed and executed over 100 structured test cases (Positive, Negative, Edge Case, and Happy paths) covering user interfaces and backend systems for microservices, order management, and bulk uploads.",
-        "<strong>API, Webhook & Integration Testing:</strong> Validated Shopify Rates APIs across multi-item and multi-parcel payloads, tested Adyen webhook notification lifecycles (including HMAC security and JSON malformation), and verified Google Sign-In access controls and Swagger API documentation constraints.",
-        "<strong>Financial & Data Integrity Validation:</strong> Spearheaded testing for currency rounding and conversion fixes (IDR, VND, MY-SG), database column mapping for bulk orders, and automated SHC (Special Handling Code) override and lock rules.",
-        "<strong>Cross-Functional Production Deployments:</strong> Collaborated closely with engineering and product teams to feed testing metrics directly into production change requests, utilizing Jira, Confluence, Postman, and Sentry for error tracking and issue resolution."
+        "<strong>Test engineering:</strong> Designed and executed over 100 structured test cases (positive, negative, edge case, and happy path) covering user interfaces and backend systems for microservices, order management, and bulk uploads.",
+        "<strong>API, webhook and integration testing:</strong> Validated Shopify Rates APIs across multi-item and multi-parcel payloads, tested Adyen webhook notification lifecycles (including HMAC security and JSON malformation), and verified Google Sign-In access controls and Swagger API documentation constraints.",
+        "<strong>Financial and data integrity:</strong> Spearheaded testing for currency rounding and conversion fixes (IDR, VND, MYR, SGD), database column mapping for bulk orders, and automated SHC (Special Handling Code) override and lock rules.",
+        "<strong>Production deployments:</strong> Worked with engineering and product teams to feed testing metrics into production change requests, using Jira, Confluence, Postman, and Sentry for error tracking and issue resolution."
       ]
     },
     {
@@ -36,10 +36,10 @@
       "startDate": "2025-12",
       "endDate": "2026-03",
       "highlights": [
-        "Engineered precise emotional and linguistic labels for massive datasets to optimize the predictive accuracy of sophisticated machine learning models and speech recognition processing pipelines.",
-        "Audited cross-functional team submissions and verified complex task revisions to guarantee strict alignment with rigorous quality benchmarks and specific client-mandated technical specifications.",
-        "Interfaced directly with quality assurance specialists and external partners to mitigate labeling discrepancies and sustain a high-velocity output of production-grade training data.",
-        "Elevated overall dataset reliability by implementing systematic error-detection procedures for enforcing standardized workflows to minimize variance during high-volume processing cycles in fast-paced environments."
+        "Produced precise emotional and linguistic labels for large datasets used to improve machine learning models and speech recognition pipelines.",
+        "Audited cross-functional team submissions and verified complex revisions against quality benchmarks and client technical specifications.",
+        "Worked directly with quality assurance specialists and external partners to resolve labeling discrepancies and sustain a high output of production-grade training data.",
+        "Improved dataset reliability with systematic error-detection procedures and standardized workflows that reduced variance during high-volume processing."
       ]
     },
     {
@@ -48,9 +48,9 @@
       "startDate": "2024-07",
       "endDate": "2024-10",
       "highlights": [
-        "Rectified hardware and software malfunctions across internal networks to bolster operational uptime for eliminating technical bottlenecks within the organization's daily business infrastructure.",
-        "Provisioned comprehensive system environments by executing complex software deployments and configuring secure network procedures for various internal workstations.",
-        "Authored detailed technical manuals and troubleshooting guides to streamline internal helpdesk workflows for accelerating the resolution of recurring hardware and software support inquiries."
+        "Resolved hardware and software malfunctions across internal networks to improve uptime and remove technical bottlenecks.",
+        "Set up internal workstations, including software deployment and secure network configuration.",
+        "Wrote technical manuals and troubleshooting guides that streamlined helpdesk workflows for recurring hardware and software issues."
       ]
     }
   ],
@@ -58,47 +58,67 @@
     {
       "name": "Final Year Project: EnerRural - Adaptive Machine Learning Energy Hub for Rural Empowerment",
       "startDate": "2024-07",
-      "endDate": "2025-10",
+      "endDate": "2025-07",
       "highlights": [
         "Developed a Q-Learning reinforcement model in Python to optimize rural microgrid energy storage by analyzing solar patterns and real-time weather forecast data."
       ],
-      "keywords": ["Python", "Q-Learning", "Reinforcement Learning"]
+      "keywords": [
+        "Python",
+        "Q-Learning",
+        "Reinforcement Learning"
+      ]
     },
     {
-      "name": "Final Year Project: IQRA - Intelligent Quranic Recitation via AI",
-      "startDate": "2021-10",
-      "endDate": "2022-01",
+      "name": "Integrated Design Project: IQRA - Intelligent Quranic Recitation via AI",
+      "startDate": "2024-03",
+      "endDate": "2024-06",
       "highlights": [
-        "Designed a real-time AI application utilizing speech recognition and NLP techniques to convert live Quranic recitations into synchronized on-screen text which improved user accessibility and learning."
+        "Designed a real-time AI application using speech recognition and NLP to convert live Quranic recitations into synchronized on-screen text, improving accessibility and learning."
       ],
-      "keywords": ["Speech Recognition", "NLP"]
+      "keywords": [
+        "Speech Recognition",
+        "NLP"
+      ]
     }
   ],
   "skills": [
     {
-      "name": "Core Expertise",
+      "name": "Quality Assurance",
       "keywords": [
+        "Test Case Design",
+        "API Testing",
+        "Webhook Testing",
+        "Integration Testing",
+        "Data Validation",
+        "Postman",
+        "Swagger",
+        "Jira",
+        "Confluence",
+        "Sentry"
+      ]
+    },
+    {
+      "name": "Data & AI",
+      "keywords": [
+        "Python",
+        "SQL",
+        "Data Analysis",
         "Data Annotation",
         "Data Labeling",
         "Reinforcement Learning",
         "NLP",
         "Speech Recognition",
-        "Speech-to-Text",
-        "Data Analysis",
-        "Data Validation",
-        "Quality Assurance",
-        "IT Support",
-        "Troubleshooting",
-        "Cybersecurity Awareness"
+        "Speech-to-Text"
       ]
     },
     {
-      "name": "Technical Skills",
-      "keywords": ["Microsoft Office Suite (Word, Excel, PowerPoint)", "Python", "SQL"]
-    },
-    {
-      "name": "QA & Testing Tools",
-      "keywords": ["Jira", "Confluence", "Postman", "Sentry", "Swagger"]
+      "name": "IT & Security",
+      "keywords": [
+        "IT Support",
+        "Troubleshooting",
+        "Cybersecurity Awareness",
+        "Microsoft Office (Word, Excel, PowerPoint)"
+      ]
     },
     {
       "name": "Soft Skills",
@@ -116,18 +136,12 @@
     {
       "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
       "area": "Computer Engineering",
-      "studyType": "Bachelor of Computer Engineering with Honors",
+      "studyType": "Bachelor of Computer Engineering with Honours",
       "startDate": "2022-03",
       "endDate": "2025-07",
-      "score": "CGPA: 3.44, Dean List: 3 Semesters",
+      "score": "CGPA: 3.44, Dean's List: 3 semesters",
       "courses": [
-        "Data Structure and Algorithm",
-        "Database & Cloud System",
-        "Information Security",
-        "Operating System",
-        "Machine Learning",
-        "Digital Image Processing",
-        "Artificial Intelligence"
+        "Relevant coursework: Data Structure and Algorithm, Database & Cloud System, Information Security, Operating System, Machine Learning, Digital Image Processing, Artificial Intelligence"
       ]
     },
     {
@@ -139,54 +153,48 @@
       "score": "CGPA: 3.50"
     }
   ],
-  "awards": [
-    {
-      "title": "Gold Medal — INOTEK 2425/2",
-      "date": "2025",
-      "summary": "Final Year Project (2025)"
-    },
-    {
-      "title": "Silver Medal — Jejak Inovasi",
-      "date": "2025",
-      "summary": "2025"
-    },
-    {
-      "title": "Silver Medal — Virtual Innovation Competition (VIC)",
-      "date": "2024",
-      "summary": "2024"
-    },
-    {
-      "title": "Entrepreneurship Award — INOTEK 2324/2",
-      "date": "2024",
-      "summary": "2024"
-    }
-  ],
   "certificates": [
     {
       "name": "CompTIA SecurityX",
       "issuer": "CompTIA",
-      "date": "2026-07",
-      "startDate": "2025-11",
-      "endDate": "2026-07",
-      "credentialId": "69d70b7eeef64834a2ace5883850ceda"
+      "date": "2026-07"
     },
     {
-      "name": "KYOUTH Graduan (Khazanah Youth Development Programme)",
-      "issuer": "Khazanah",
-      "date": "2026-11",
-      "startDate": "2026-07",
-      "endDate": "2026-11",
-      "summary": "Selected participant for graduate workforce integration; eligible for a 3-month On-the-Job Training (OJT) placement with a full monthly stipend sponsored by Khazanah."
+      "name": "K-Youth Graduan (graduate training programme)",
+      "issuer": "Khazanah Youth Development Programme",
+      "date": "2026-11"
     }
   ],
-  "publications": [
+  "awards": [
     {
-      "name": "Scopus Proceeding — DiFCON (MMU)",
-      "releaseDate": "2025"
+      "title": "Gold Medal",
+      "date": "2025",
+      "summary": "INOTEK 2425/2, Final Year Project (2025)"
     },
     {
-      "name": "Proceeding Paper — Virtual Innovation Competition (VIC)",
-      "releaseDate": "2024"
+      "title": "Silver Medal",
+      "date": "2025",
+      "summary": "Jejak Inovasi (2025)"
+    },
+    {
+      "title": "Silver Medal",
+      "date": "2024",
+      "summary": "Virtual Innovation Competition (VIC) (2024)"
+    },
+    {
+      "title": "Entrepreneurship Award",
+      "date": "2024",
+      "summary": "INOTEK 2324/2 (2024)"
+    },
+    {
+      "title": "Publication",
+      "date": "2025",
+      "summary": "Scopus Proceeding, DiFCON, MMU (2025)"
+    },
+    {
+      "title": "Publication",
+      "date": "2024",
+      "summary": "Proceeding Paper, Virtual Innovation Competition (VIC) (2024)"
     }
   ],
   "languages": [
